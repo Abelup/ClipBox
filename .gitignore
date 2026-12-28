@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+._*
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*~
+
+# 环境与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# 构建产物
+dist/
+build/
+*.log
+*.sqlite*
+*.db*
+*.pid
+*.app/
+*.zip
+*.dmg
+*.profraw
+images/
+menubar/ClipBoxMenu
+*.iconset/
+*.xcuserstate
+xcuserdata/
